@@ -1,0 +1,18 @@
+[package]
+name = "lume"
+version = "0.1.0"
+edition = "2024"
+authors = ["Sergio Bonatto <bonatto@tutanota.com>"]
+description = "A minimalist C project scaffolding tool"
+license = "MIT"
+repository = "https://github.com/sergiobonatto/lume"
+readme = "README.md"
+keywords = ["c", "scaffolding", "generator", "cli"]
+categories = ["development-tools"]
+
+[dependencies]
+anyhow = "1.0.102"
+clap = { version = "4.6.0", features = ["derive"] }
+colored = "3.1.1"
+indoc = "2.0.7"
+which = "8.0.2"
