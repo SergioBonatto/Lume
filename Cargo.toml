@@ -1,11 +1,11 @@
 [package]
-name = "lume"
+name = "horos"
 version = "0.1.0"
 edition = "2024"
 authors = ["Sergio Bonatto <bonatto@tutanota.com>"]
 description = "A minimalist C project scaffolding tool"
 license = "MIT"
-repository = "https://github.com/sergiobonatto/lume"
+repository = "https://github.com/sergiobonatto/horos"
 readme = "README.md"
 keywords = ["c", "scaffolding", "generator", "cli"]
 categories = ["development-tools"]

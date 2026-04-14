@@ -1,4 +1,4 @@
-# lume
+# horos
 
 A command-line utility for bootstrapping C projects with pre-configured build environments and language server protocol (LSP) settings.
 
@@ -11,13 +11,13 @@ cargo install --path .
 
 ### From Crates.io
 ```bash
-cargo install lume
+cargo install horos
 ```
 
 ## Usage
 
 ```bash
-lume <PROJECT_NAME> [OPTIONS]
+horos <PROJECT_NAME> [OPTIONS]
 ```
 
 ### Options
@@ -55,7 +55,7 @@ A freestanding environment for bare-metal or OS development. Uses `-ffreestandin
 The tool prevents path traversal attacks by rejecting project names containing `..` components or absolute paths. All project names are sanitized against shell-sensitive characters (`;`, `&`, `|`, `$`, etc.) to ensure safety in the generated `build.sh`.
 
 ### Resource Management
-`lume` optimizes memory usage during template generation by pre-allocating string buffers and using direct buffer writing. It caches `PathBuf` structures to minimize redundant filesystem joining operations.
+`horos` optimizes memory usage during template generation by pre-allocating string buffers and using direct buffer writing. It caches `PathBuf` structures to minimize redundant filesystem joining operations.
 
 ### Clangd Integration
 The generated `.clangd` file includes the host's `clang` resource directory (detected via `clang -print-resource-dir`) to ensure the LSP can resolve system-level headers correctly in isolated or cross-compilation environments.

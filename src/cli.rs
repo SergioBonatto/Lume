@@ -1,7 +1,7 @@
 use clap::{Parser, ValueEnum};
 
 #[derive(Parser, Debug)]
-#[command(name = "lume")]
+#[command(name = "horos")]
 #[command(about = "A minimalist C project scaffolding tool", long_about = None)]
 pub struct Args {
     /// Name of the project
